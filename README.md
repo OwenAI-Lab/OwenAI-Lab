@@ -2,12 +2,60 @@
 
 # 老罗搞技术 · Owen.AI
 
-**AI is redefining software development. People who know the business inside out are redefining software.**
+> **AI 正在重新定义软件开发，而真正懂业务的人，正在重新定义软件。**
+>
+> **AI is redefining software development. People who know the business inside out are redefining software.**
 
-我是老罗，做了十几年跨境电商和国际物流。现在用 AI 把自己干过的业务写进软件里。从电商 ERP 和 FBA 物流系统开始，我会分阶段开放独立模块和社区版源码。
+十几年跨境电商与国际物流实战经验。  
+第一批拥抱 AI 的跨境实战派。
 
-I’m Owen. After more than a decade in cross-border e-commerce and international logistics, I’m building the tools I wanted on the job. I use AI to develop ERP and freight software, and I plan to publish the source code for individual modules and community editions in stages.
+深度融合 AI，亲身体验了什么叫真正的降本增效，**什么叫一个人顶 30 个人的效率。**
 
+### 专注跨境电商全链路应用系统开发
+
+电商 ERP｜FBA 物流｜空运小包｜海外仓 WMS｜末端打单
+
+都是自己干过的业务，正在用 AI 把十几年的行业经验写进代码里。
+
+**陆续开发，逐步公开源码。** [个人非商业使用免费，商用须先授权。](#licensing)
+
+分享 AI 编程、开源项目、商业系统及企业级 FDE 实战。
+
+### 🤝 交流与合作
+
+源码授权｜系统部署｜技术交流｜企业合作
+
+欢迎同行交流，结识更多有想法、有执行力的朋友。
+
+[加微信联系我 · OwenAI888](#wechat) · [加入知识星球](#community)
+
+---
+
+### About Owen
+
+I’ve spent more than a decade working in cross-border e-commerce and international logistics. I was one of the early AI adopters in the industry.
+
+By building AI into my daily workflows, I’ve seen firsthand how it can cut costs and save time. On some tasks, **I’ve been able to do the work of 30 people on my own.**
+
+### Software for every stage of cross-border e-commerce
+
+E-commerce ERP · FBA freight · Air parcel shipping · Overseas warehouse management (WMS) · Last-mile label printing
+
+I’ve worked in each of these areas. Now I’m using AI to turn that experience into code.
+
+**I’m building these systems and publishing their source code in stages.** [Personal, non-commercial use is free. Commercial use requires prior authorization.](#licensing)
+
+I share hands-on lessons from AI-assisted coding, open-source projects, commercial software and forward-deployed engineering (FDE) for enterprise clients.
+
+### 🤝 Connect and collaborate
+
+Source code licensing · System deployment · Technical discussions · Business partnerships
+
+I’d love to meet fellow practitioners with ideas they’re ready to put into practice.
+
+[Contact me on WeChat · OwenAI888](#wechat) · [Join the paid community](#community)
+
+<a id="licensing"></a>
 ## 源码使用与商业授权 · Licensing
 
 [中英文商业授权协议 · Commercial license](COMMERCIAL-LICENSE.md) · [授权单模板 · Order form](ORDER.md)
