@@ -90,15 +90,38 @@ Join my paid community on 知识星球 for project walkthroughs, data modeling, 
 **Request an invite** via [WeChat](#wechat) at `OwenAI888`. Include “星球” in your request.
 
 <a id="projects"></a>
-## 开发方向 · What I’m building
+## 用 AI 重新定义跨境 ERP 与智慧物流
+### Rethinking cross-border ERP and logistics with AI
 
-| 系统 · Product | 要解决的问题 · Workflow |
+**电商 ERP｜让业务数据推动团队行动**
+
+ERP 的基础是存好业务数据、理顺内部流程。我想再往前走一步，让 AI 读懂销售、采购、库存和财务之间的关系，主动发现风险，提出建议，并在确认后推动各部门协同执行。
+
+比如，某款商品销量突然上涨，AI 可以结合现有库存、在途货量和采购周期，预估哪天会断货，给出补货数量和发运方案。负责人确认后，系统生成采购和发运任务，持续跟踪进度。
+
+**目标是让团队用同样的时间处理两倍的业务量。** 我会用每人每天处理的订单量、异常处理时长和差错率来检验效果。
+
+**E-commerce ERP | Turning business data into coordinated action**
+
+ERP gives teams a shared record of their business and a consistent way to work. I’m building AI into that foundation to connect sales, purchasing, inventory and finance, flag risks and coordinate work once a decision is approved.
+
+When sales spike, AI can use stock on hand, inbound shipments and supplier lead times to predict a stockout and recommend how much to reorder and when to ship. Once approved, the ERP creates purchasing and shipping tasks and tracks progress.
+
+**The goal is to double throughput in the same working hours.** I’ll track orders per person per day, exception resolution time and error rates.
+
+### 智慧物流｜让每个环节提前知道下一步怎么做
+### Intelligent logistics | Helping teams act before delays spread
+
+把订单、仓库作业、承运商轨迹和签收信息连起来。比如航班延误时，系统可以找出受影响的订单，重算预计到达时间，提醒海外仓调整人手，并把有超时风险的包裹交给客服跟进。
+
+By connecting orders, warehouse activity, carrier updates and delivery confirmations, a flight delay can trigger a coordinated response. The system can identify affected orders, revise arrival estimates, alert warehouses to adjust staffing and flag at-risk parcels for customer support.
+
+| 系统 · System | AI 与自动化的开发方向 · AI and automation roadmap |
 | --- | --- |
-| 电商 ERP · E-commerce ERP | 退货后重算单品利润 · Recalculate SKU margins after returns |
-| FBA 物流 · FBA freight | 按计费重和附加费比较渠道 · Compare routes by billable weight and surcharges |
-| 空运小包 · Air parcels | 按目的地、重量和时效选服务 · Select services by destination, weight and delivery time |
-| 海外仓 WMS · Warehouse management | 退件质检后恢复可售库存 · Return inspected items to sellable stock |
-| 末端打单 · Shipping labels | 打印失败后安全重打 · Reprint labels without creating duplicate shipments |
+| **FBA 头程** · FBA freight | 结合补货需求、舱位和入仓预约规划运输，延误时评估断货风险并建议改线。<br>Plan freight around replenishment needs, capacity and delivery appointments. Assess stockout risks and suggest alternatives when delays occur. |
+| **空运小包** · Air parcels | 根据实时运力、历史妥投表现和成本分配渠道，提前识别积压和超时风险。<br>Route parcels using current capacity, delivery history and cost. Flag emerging backlogs and likely delays. |
+| **海外仓 WMS** · Overseas WMS | 预测到货量和订单高峰，动态调整库位、拣货批次和人员安排。<br>Forecast inbound volumes and order peaks to adjust storage locations, picking waves and staffing. |
+| **末端打单与配送** · Last-mile shipping | 发货前核验地址、匹配承运商并批量打单，发货后跟踪异常直至签收。<br>Validate addresses, select carriers and generate labels in batches. Track delivery issues through final receipt. |
 
 源码公开范围和使用条件以各仓库的许可证为准。  
 See each repository’s license for terms of use.
